@@ -27,15 +27,17 @@ Use Case 01.06.01: Estimate fair fare
 
 For US 01.07.01: Confirm completion of a request and enable payment
 Use Case 01.07.01: 
-* Test 1: 
+* Test 1: see that request object changes from "accepted" to "confirmed" 
 
-For US 01.08.01: Confirm driver
-Use Case 01.08.01: 
-* Test 1: 
+For US 01.08.01: 
+Use Case 01.08.01: Confirm driver
+* Test 1: see that request object changes from "accepted" to "confirmed" 
+
 
 For US 02.01.01: 
 Use Case 02.01.01: View status of request
 * Test 1: return request's type and related information 
+
 
 For 03.01.01: 
 Use Case 03.01.01: User profile creation 
@@ -49,3 +51,52 @@ Use Case 03.02.01: Edit profile information
 For 03.03.01: 
 Use Case 03.03.01: Retrieve user
 * Test 1: return User object using username
+
+
+For US 04.01.01: 
+Use Case 04.01.01: browse/search for open requests by geo-location
+* Test 1: return list of requests using specified location with default/specified radius
+
+For US 04.02.01
+Use Case 04.02.01: browse/search for open requests by keyword
+* Test 1: return list of requests using input by user
+
+
+For US 05.01.01
+Use Case 05.01.01: 
+As a driver,  I want to accept a request I agree with and accept that offered payment upon completion.
+
+US 05.02.01
+As a driver, I want to view a list of things I have accepted that are pending, each request with its description, and locations.
+
+US 05.03.01
+As a driver, I want to see if my acceptance was accepted.
+
+US 05.04.01
+As a driver, I want to be notified if my ride offer was accepted.
+
+
+
+Offline behavior
+US 08.01.01
+As an driver, I want to see requests that I already accepted while offline.
+
+US 08.02.01
+As a rider, I want to see requests that I have made while offline.
+
+US 08.03.01
+As a rider, I want to make requests that will be sent once I get connectivity again.
+
+
+US 08.04.01
+As a driver, I want to accept requests that will be sent once I get connectivity again.
+
+
+
+Location
+US 10.01.01 
+As a rider, I want to specify a start and end geo locations on a map for a request.
+
+US 10.02.01 (added 2016-02-29)
+As a driver, I want to view start and end geo locations on a map for a request.
+
