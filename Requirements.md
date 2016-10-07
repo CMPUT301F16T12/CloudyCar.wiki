@@ -38,9 +38,14 @@ Use Case 02.01.01: View status of request
 * Test 1: return request's type and related information 
 
 For 03.01.01: 
-Use Case  03.01.01: User profile creation 
+Use Case 03.01.01: User profile creation 
 * Test 1: can construct user object
-* Test 2: queries server for uniqueness of username
 * Test 3: edit user object -> "get" user info with new changes
 
-For 
+For 03.02.01: 
+Use Case 03.02.01: Edit profile information
+* Test 1: queries server for uniqueness of username
+
+For 03.03.01: 
+Use Case 03.03.01: Retrieve user
+* Test 1: return User object using username
