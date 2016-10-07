@@ -42,7 +42,7 @@ Use Case 02.01.01: View status of request
 For 03.01.01: 
 Use Case 03.01.01: User profile creation 
 * Test 1: can construct user object
-* Test 3: edit user object -> "get" user info with new changes
+* Test 2: edit user object -> "get" user info with new changes
 
 For 03.02.01: 
 Use Case 03.02.01: Edit profile information
@@ -63,40 +63,44 @@ Use Case 04.02.01: browse/search for open requests by keyword
 
 
 For US 05.01.01
-Use Case 05.01.01: 
-As a driver,  I want to accept a request I agree with and accept that offered payment upon completion.
+Use Case 05.01.01: (driver) accept a request and accept payment 
+* Test 1: View "pending" requests in search (04.01.01/04.01.02) and accept it ("pending"->"accepted")
 
-US 05.02.01
-As a driver, I want to view a list of things I have accepted that are pending, each request with its description, and locations.
+For US 05.02.01
+Use Case 05.02.01: (driver) view pending accepts with its description and locations.
+* Test 1: View accepted, non-confirmed requests
 
-US 05.03.01
-As a driver, I want to see if my acceptance was accepted.
+For US 05.03.01
+Use Case 05.03.01: (driver) view acceptance accepted
+* Test 1: Get confirmation of ACK of acceptance
 
-US 05.04.01
-As a driver, I want to be notified if my ride offer was accepted.
-
-
-
-Offline behavior
-US 08.01.01
-As an driver, I want to see requests that I already accepted while offline.
-
-US 08.02.01
-As a rider, I want to see requests that I have made while offline.
-
-US 08.03.01
-As a rider, I want to make requests that will be sent once I get connectivity again.
+For US 05.04.01
+Use Case 05.04.01: (driver) notified for accepted ride offer
+* Test 1: Get a notification that a ride was confirmed
+* Test 2: View "confirmed" requests
 
 
-US 08.04.01
-As a driver, I want to accept requests that will be sent once I get connectivity again.
+For US 08.01.01
+Use Case 08.01.01: (driver) view driver's accepted requests while offline
+* Test 1: Persist 05.03.01
+
+For US 08.02.01
+Use Case 08.02.01: (rider) view requests made while offline
+* Test 1: Persist 05.04.01
+
+For US 08.03.01
+Use Case 08.03.01: (rider) make requests that are sent once online
+* Test 1: on resumed connectivity, send pending rider request to server
+
+For US 08.04.01
+Use Case 08.04.01: (driver) accept requests that are sent once online
+* Test 1: on resumed connectivity, send driver's accepted request to server
 
 
+For US 10.01.01 
+Use Case 10.01.01: (rider) specify points A and B with a map 
+* Test 1: Clicking two points on a map returns lat/long of the points
 
-Location
-US 10.01.01 
-As a rider, I want to specify a start and end geo locations on a map for a request.
-
-US 10.02.01 (added 2016-02-29)
-As a driver, I want to view start and end geo locations on a map for a request.
-
+For US 10.02.01 
+Use Case 10.02.01: (driver) view points A and B with a map 
+* Test 1: launch map view displaying points A and B
