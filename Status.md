@@ -5,10 +5,11 @@
 |Goal|To see the status of requests which the user is involved in|
 |Trigger|The user navigates to their request list|
 |Precondition|The user is involved in one or more requests|
-|Postcondition|User has browses their requests|
-|Basic Flow|1. User navigates to their request list|
+|Postcondition|System displays the status of the user's requests|
+|Basic Flow|1. User requests the list of requests from the system|
 ||2. User browses the list of requests they are involved in|
-|Exceptions|1. An error occurs while fetching the requests from the server|
+|Exceptions|1. An error occurs while fetching the requests from the system|
+||1.1 Display an empty list and a message indicating that the requests could not be loaded|
 |Qualities||
 |Constraints||
 |Includes||
