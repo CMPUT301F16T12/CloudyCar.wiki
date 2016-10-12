@@ -1,8 +1,8 @@
 |US 02.01.01||
 |---|---|
 |Use Case Name|See the status of requests|
-|Participating Actors|Rider and Driver|
-|Goal|User sees the status of requests they are involved in|
+|Participating Actors|Users|
+|Goal|To see the status of requests which the user is involved in|
 |Trigger|The user navigates to their request list|
 |Precondition|The user is involved in one or more requests|
 |Postcondition|User has browses their requests|
@@ -13,7 +13,7 @@
 |Constraints||
 |Includes||
 |Extends||
-|Related Artifacts||
+|Related Artifacts|US 01.01.01, US 01.07.01,  US 01.08.01, US 05.01.01, US 08.01.01|
 |Notes||
 |Open Issues||
 |Test Cases|1. The list of requests a user is involved in is populated|
