@@ -7,4 +7,5 @@
     * [Accepting](https://github.com/CMPUT301F16T12/CloudyCar/wiki/Accepting)
     * [Offline Behavior](https://github.com/CMPUT301F16T12/CloudyCar/wiki/Offline-Behavior)
     * [Location](https://github.com/CMPUT301F16T12/CloudyCar/wiki/Location)
+* [Release Plans](https://github.com/CMPUT301F16T12/CloudyCar/wiki/Release-Planning)
 * [Glossary](https://github.com/CMPUT301F16T12/CloudyCar/wiki/Glossary)
