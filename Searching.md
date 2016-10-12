@@ -1,4 +1,4 @@
-|US 04.01.01||
+|UC 04.01.01||
 |---|---|
 |Use Case Name|Browse and search for open requests by geo-location|
 |Participating Actors|Driver|
@@ -20,7 +20,7 @@
 |Open Issues||
 |Test Cases|1. |
 
-|US 04.02.01||
+|UC 04.02.01||
 |---|---|
 |Use Case Name|Browse and search for open requests by keyword|
 |Participating Actors|Driver|

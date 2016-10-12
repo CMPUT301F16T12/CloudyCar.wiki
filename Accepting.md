@@ -1,4 +1,4 @@
-|US 05.01.01||
+|UC 05.01.01||
 |---|---|
 |Use Case Name|Acceptance of request|
 |Participating Actors|Driver|
@@ -20,7 +20,7 @@
 |Open Issues||
 |Test Cases|1.|
 
-|US 05.02.01||
+|UC 05.02.01||
 |---|---|
 |Use Case Name|Listing of accepted requests|
 |Participating Actors|Driver|
@@ -39,7 +39,7 @@
 |Open Issues||
 |Test Cases|1.|
 
-|US 05.03.01||
+|UC 05.03.01||
 |---|---|
 |Use Case Name|Visible acceptance|
 |Participating Actors|Uers|
@@ -61,7 +61,7 @@
 |Open Issues||
 |Test Cases|1.|
 
-|US 05.04.01||
+|UC 05.04.01||
 |---|---|
 |Use Case Name|Ride offer acceptance notification|
 |Participating Actors|Users|

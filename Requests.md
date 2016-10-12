@@ -1,4 +1,4 @@
-|US 01.01.01||
+|UC 01.01.01||
 |---|---|
 |Use Case Name|Request Ride|
 |Participating Actors|Rider|
@@ -15,7 +15,7 @@
 |Constraints||
 |Includes||
 |Extends||
-|Related Artifacts||
+|Related Artifacts|US 01.01.01|
 |Notes||
 |Open Issues||
 |Test Cases|1.|

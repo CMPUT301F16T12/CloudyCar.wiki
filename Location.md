@@ -1,4 +1,4 @@
-|US 10.01.01||
+|UC 10.01.01||
 |---|---|
 |Use Case Name|Specification of start and end geo-location|
 |Participating Actors|Rider|
@@ -22,7 +22,7 @@
 |Open Issues||
 |Test Cases|1.|
 
-|US 10.02.01||
+|UC 10.02.01||
 |---|---|
 |Use Case Name|Viewing of start and end geo-locations|
 |Participating Actors|Driver|

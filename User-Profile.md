@@ -1,4 +1,4 @@
-|US 03.01.01||
+|UC 03.01.01||
 |---|---|
 |Use Case Name|Profiles with unique username and contact information|
 |Participating Actors|User|
@@ -21,7 +21,7 @@
 |Open Issues||
 |Test Cases|1. Attempt to create user with username that already exists|
 
-|US 03.02.01||
+|UC 03.02.01||
 |---|---|
 |Use Case Name|Contact information is editable|
 |Participating Actors|Users|
@@ -44,7 +44,7 @@
 |Open Issues||
 |Test Cases|1. Updating a user profile and then retrieving the profile from the server and comparing it to the locally updated profile|
 
-|US 03.03.01||
+|UC 03.03.01||
 |---|---|
 |Use Case Name|Retrieve user information from username|
 |Participating Actors|Users|

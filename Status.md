@@ -1,4 +1,4 @@
-|US 02.01.01||
+|UC 02.01.01||
 |---|---|
 |Use Case Name|See the status of requests|
 |Participating Actors|Users|

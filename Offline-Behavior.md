@@ -1,4 +1,4 @@
-|US 08.01.01||
+|UC 08.01.01||
 |---|---|
 |Use Case Name|View accepted requests when offline|
 |Participating Actors|Drivers|
@@ -18,7 +18,7 @@
 |Open Issues||
 |Test Cases|1.|
 
-|US 08.02.01||
+|UC 08.02.01||
 |---|---|
 |Use Case Name|View ride requests when offline|
 |Participating Actors|Riders|
@@ -38,7 +38,7 @@
 |Open Issues||
 |Test Cases|1.|
 
-|US 08.03.01||
+|UC 08.03.01||
 |---|---|
 |Use Case Name|Make requests that will be sent once I get connectivity again|
 |Participating Actors|Rider|
@@ -59,7 +59,7 @@
 |Open Issues||
 |Test Cases|1.|
 
-|US 08.04.01||
+|UC 08.04.01||
 |---|---|
 |Use Case Name|Accept requests that will be sent once I get connectivity again|
 |Participating Actors|Driver|
