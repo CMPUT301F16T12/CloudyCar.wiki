@@ -6,7 +6,7 @@
 - Route: The path of travel requested by a Rider, which includes a "start" and "end" location.
 - Request: The broadest representation of what a Rider creates when they use the app, including but not limited to information about the requested Route, users involved, and suggested price.
 
-#Stages of A Request
+#Stages of a Request
 1. Pending: The user has successfully posted the ride request.
 2. Accepted: A driver has accepted the posted ride request.
 3. Confirmed: The user has confirmed they are happy with the driver, and would like to start the ride.
