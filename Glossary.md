@@ -1,6 +1,6 @@
 #General Terminology
-- Profile: All information about a given user.
-- User: A person who has installed the app and created a Profile.
+- User Account: All information about related to a user. See https://en.wikipedia.org/wiki/User_(computing)#User_account
+- User: A person who has installed the app and created a Profile. See https://en.wikipedia.org/wiki/User_(computing)#End_user
 - Rider: A user engaged in the process of requesting or receiving a ride.
 - Driver: An user engaged in the process of accepting a ride request or giving a ride.
 - Route: The path of travel requested by a Rider, which includes a "start" and "end" location.
