@@ -67,7 +67,7 @@
 |UC 05.04.01||
 |---|---|
 |Use Case Name|Ride offer acceptance notification|
-|Participating Actors|Users|
+|Participating Actors|Driver (primary) rider (secondary)|
 |Goal|To give the driver real time notification of confirmed requests, even if he is outside of the app|
 |Trigger|A rider confirms a driver's accepted request|
 |Precondition|The driver has accepted a request|
@@ -75,8 +75,7 @@
 |Basic Flow|1. A driver accepts a request|
 ||2. A rider confirms that driver|
 ||3. The driver is sent an e-mail to notify him of the confirmed request|
-|Exceptions|1. The rider does not have connectivity|
-||2. The driver does not have connectivity|
+|Exceptions||
 |Qualities||
 |Constraints||
 |Includes||

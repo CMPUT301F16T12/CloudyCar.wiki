@@ -12,7 +12,8 @@
 ||4. The rider chooses the end location|
 ||5. The rider can move/modify the end and start locations to their liking|
 ||6. The rider confirms the locations|
-|Exceptions|1. The mapping service fails|
+|Exceptions|2. The mapping service fails|
+||2.1 Display an error message stating that the map could not load|
 |Qualities||
 |Constraints||
 |Includes||
@@ -33,7 +34,8 @@
 |Basic Flow|1. Driver picks an open request|
 ||2. The driver clicks a button to open a map view|
 ||3. The driver is shown a map view with the start and end geo-locations clearly marked|
-|Exceptions|1. The mapping service fails|
+|Exceptions|3. The mapping service fails|
+||3.1 Display an error message stating that the map could not load|
 |Qualities||
 |Constraints||
 |Includes||
