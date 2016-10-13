@@ -14,7 +14,7 @@
 |Constraints||
 |Includes||
 |Extends||
-|Related Artifacts|US 01.01.01, US 01.07.01,  US 01.08.01, US 05.01.01, US 08.01.01|
+|Related Artifacts|US 01.01.01, US 01.07.01,  US 01.08.01, US 02.01.01, US 05.01.01, US 08.01.01|
 |Notes||
 |Open Issues||
 |Test Cases|1. The list of requests a user is involved in is populated|
