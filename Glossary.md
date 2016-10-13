@@ -20,8 +20,10 @@
 - Request: The broadest representation of what a Rider creates when they use the app, including but not limited to information about the requested Route, users involved, and suggested price.
 - Profile: All information about a given user.
 - User: A person who has installed the app and created a Profile.
+
 #Technical Terminology
 - Local Data: All data accessible by a user within the app without internet connectivity.
+
 
 
 
