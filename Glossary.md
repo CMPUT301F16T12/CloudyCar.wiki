@@ -15,7 +15,7 @@
 #Driver-related Terminology
 - Geo-filtered requests: The list of Pending Requests presented to a Driver after they have set a Pickup and/or Drop-off Region.
 - Keyword-filtered requests: The list of Pending Requests presented to a Driver after they have entered a Keyword into the keyword filter field.
-- Keyword: A String entered by a Driver into the keyword filter field.
+- Keyword: A String entered by a Driver into the keyword filter field. See https://en.wikipedia.org/wiki/Index_term
 - Pickup Region: The circular, Driver defined area that all geo-filtered Request's Routes must have their start location within.
 - Drop-off Region: The circular, Driver defined area that all geo-filtered Request's Routes must have their end location within.
 
