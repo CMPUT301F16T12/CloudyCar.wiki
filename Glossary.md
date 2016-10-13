@@ -24,6 +24,7 @@
 
 #Technical Terminology
 - Local Data: All data accessible by a user within the app without internet connectivity.
+- Username: The unique identifying name associated with a profile.
 
 
 
