@@ -19,7 +19,7 @@
 |Related Artifacts|US 01.01.01, US 04.01.01, US 10.02.01|
 |Notes||
 |Open Issues||
-|Test Cases|1. |
+|Test Cases|[Searching Tests](https://github.com/CMPUT301F16T12/CloudyCar/blob/master/CloudyCar/app/src/test/java/com/cloudycrew/cloudycar/SearchingTests.java)|
 
 |UC 04.02.01||
 |---|---|
@@ -42,4 +42,4 @@
 |Related Artifacts|US 01.01.01, US 04.02.01|
 |Notes||
 |Open Issues||
-|Test Cases|1.|
+|Test Cases|[Searching Tests](https://github.com/CMPUT301F16T12/CloudyCar/blob/master/CloudyCar/app/src/test/java/com/cloudycrew/cloudycar/SearchingTests.java)|

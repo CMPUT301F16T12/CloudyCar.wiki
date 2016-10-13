@@ -20,7 +20,7 @@
 |Related Artifacts|US 05.01.01, US 08.04.01|
 |Notes||
 |Open Issues||
-|Test Cases|1.|
+|Test Cases|[Accepting Tests](https://github.com/CMPUT301F16T12/CloudyCar/blob/master/CloudyCar/app/src/test/java/com/cloudycrew/cloudycar/AcceptingTests.java)|
 
 |UC 05.02.01||
 |---|---|
@@ -41,7 +41,7 @@
 |Related Artifacts|US 05.01.01, US 05.02.01|
 |Notes||
 |Open Issues||
-|Test Cases|1.|
+|Test Cases|[Accepting Tests](https://github.com/CMPUT301F16T12/CloudyCar/blob/master/CloudyCar/app/src/test/java/com/cloudycrew/cloudycar/AcceptingTests.java)|
 
 |UC 05.03.01||
 |---|---|

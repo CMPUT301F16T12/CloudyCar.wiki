@@ -20,7 +20,7 @@
 |Related Artifacts|US 01.05.01, US 03.01.01|
 |Notes||
 |Open Issues||
-|Test Cases|1. Attempt to create user with username that already exists|
+|Test Cases|[User Profile Tests](https://github.com/CMPUT301F16T12/CloudyCar/blob/master/CloudyCar/app/src/test/java/com/cloudycrew/cloudycar/UserProfileTests.java)|
 
 |UC 03.02.01||
 |---|---|
@@ -43,7 +43,7 @@
 |Related Artifacts|US 03.01.01, US 03.02.01|
 |Notes||
 |Open Issues||
-|Test Cases|1. Updating a user profile and then retrieving the profile from the server and comparing it to the locally updated profile|
+|Test Cases|[User Profile Tests](https://github.com/CMPUT301F16T12/CloudyCar/blob/master/CloudyCar/app/src/test/java/com/cloudycrew/cloudycar/UserProfileTests.java)|
 
 |UC 03.03.01||
 |---|---|
@@ -64,4 +64,4 @@
 |Related Artifacts|US 01.05.01, US 03.01.01, US 03.03.01|
 |Notes||
 |Open Issues||
-|Test Cases|1. Query the system for an entire user from only a username string|
+|Test Cases|[User Profile Tests](https://github.com/CMPUT301F16T12/CloudyCar/blob/master/CloudyCar/app/src/test/java/com/cloudycrew/cloudycar/UserProfileTests.java)|

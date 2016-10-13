@@ -22,7 +22,7 @@
 |Related Artifacts|US 01.01.01, US 01.06.01, UC 10.01.01|
 |Notes||
 |Open Issues||
-|Test Cases|1.|
+|Test Cases|[Request Tests](https://github.com/CMPUT301F16T12/CloudyCar/blob/master/CloudyCar/app/src/test/java/com/cloudycrew/cloudycar/RequestTests.java)|
 
 |UC 01.02.01||
 |---|---|
@@ -46,7 +46,7 @@
 |Related Artifacts|US 01.02.01|
 |Notes||
 |Open Issues||
-|Test Cases|1.|
+|Test Cases|[Request Tests](https://github.com/CMPUT301F16T12/CloudyCar/blob/master/CloudyCar/app/src/test/java/com/cloudycrew/cloudycar/RequestTests.java)|
 
 |UC 01.03.01||
 |---|---|
@@ -67,7 +67,7 @@
 |Related Artifacts|US 01.03.01, UC 05.01.01|
 |Notes||
 |Open Issues||
-|Test Cases|1.|
+|Test Cases|[Request Tests](https://github.com/CMPUT301F16T12/CloudyCar/blob/master/CloudyCar/app/src/test/java/com/cloudycrew/cloudycar/RequestTests.java)|
 
 |UC 01.04.01||
 |---|---|
@@ -87,7 +87,7 @@
 |Related Artifacts|US 01.04.01|
 |Notes||
 |Open Issues||
-|Test Cases|1.|
+|Test Cases|[Request Tests](https://github.com/CMPUT301F16T12/CloudyCar/blob/master/CloudyCar/app/src/test/java/com/cloudycrew/cloudycar/RequestTests.java)|
 
 |UC 01.05.01||
 |---|---|
@@ -112,7 +112,7 @@
 |Related Artifacts|US 01.05.01|
 |Notes||
 |Open Issues||
-|Test Cases|1.|
+|Test Cases||
 
 |UC 01.06.01||
 |---|---|
@@ -133,7 +133,7 @@
 |Related Artifacts|US 01.07.01|
 |Notes||
 |Open Issues||
-|Test Cases|1.|
+|Test Cases|[Request Tests](https://github.com/CMPUT301F16T12/CloudyCar/blob/master/CloudyCar/app/src/test/java/com/cloudycrew/cloudycar/RequestTests.java)|
 
 |UC 01.07.01||
 |---|---|
@@ -153,4 +153,4 @@
 |Related Artifacts|US 01.08.01|
 |Notes||
 |Open Issues||
-|Test Cases|1.|
+|Test Cases|[Request Tests](https://github.com/CMPUT301F16T12/CloudyCar/blob/master/CloudyCar/app/src/test/java/com/cloudycrew/cloudycar/RequestTests.java)|

@@ -17,7 +17,7 @@
 |Related Artifacts|US 05.02.01, US 08.01.01|
 |Notes||
 |Open Issues||
-|Test Cases|1.|
+|Test Cases|[Offline Tests](https://github.com/CMPUT301F16T12/CloudyCar/blob/master/CloudyCar/app/src/test/java/com/cloudycrew/cloudycar/OfflineTests.java)|
 
 |UC 08.02.01||
 |---|---|
@@ -38,7 +38,7 @@
 |Related Artifacts|US 01.02.01, US 08.02.01|
 |Notes||
 |Open Issues||
-|Test Cases|1.|
+|Test Cases|[Offline Tests](https://github.com/CMPUT301F16T12/CloudyCar/blob/master/CloudyCar/app/src/test/java/com/cloudycrew/cloudycar/OfflineTests.java)|
 
 |UC 08.03.01||
 |---|---|
@@ -59,7 +59,7 @@
 |Related Artifacts|US 01.01.01, US 08.03.01|
 |Notes||
 |Open Issues||
-|Test Cases|1.|
+|Test Cases|[Offline Tests](https://github.com/CMPUT301F16T12/CloudyCar/blob/master/CloudyCar/app/src/test/java/com/cloudycrew/cloudycar/OfflineTests.java)|
 
 |UC 08.04.01||
 |---|---|
@@ -80,4 +80,4 @@
 |Related Artifacts|US 05.01.01, US 08.04.01|
 |Notes||
 |Open Issues||
-|Test Cases|1.|
+|Test Cases|[Offline Tests](https://github.com/CMPUT301F16T12/CloudyCar/blob/master/CloudyCar/app/src/test/java/com/cloudycrew/cloudycar/OfflineTests.java)|
