@@ -1,5 +1,5 @@
 
-|Team Member| Harley  |Arjun   |Steve   |Ryan   |George|
+|Team Member|Harley|Arjun|Steve|Ryan|George|
 |---|---|---|---|---|---|
 |Sprint Ending Oct. 20th|Request Classes and Models   | UIs and Layouts  | Investigate Google Maps API's  | User classes and models  | Works on data store  |
 |Sprint Ending Oct. 27th|US 01.01.01|US 01.02.01|US 10.01.01|US 03.01.01|Elastic Search Integration|
