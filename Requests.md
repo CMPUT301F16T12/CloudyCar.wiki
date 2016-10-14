@@ -58,6 +58,7 @@
 |Postcondition|System notifies the rider of the accepted request|
 |Basic Flow|1. Driver accepts a riders request|
 ||2. System sends an email to notify the rider|
+||3. The system displays a notification to the rider in app|
 |Exceptions|2. System fails when sending the notification email|
 ||2.1 Add e-mail to a send queue and periodically retry|
 |Qualities||

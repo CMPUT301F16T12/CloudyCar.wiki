@@ -71,10 +71,11 @@
 |Goal|To give the driver real time notification of confirmed requests, even if he is outside of the app|
 |Trigger|A rider confirms a driver's accepted request|
 |Precondition|The driver has accepted a request|
-|Postcondition|The driver now has an e-mail notifying him of the confirmed request|
+|Postcondition|The driver now has an e-mail notifying him of the confirmed request and a visible notification in app|
 |Basic Flow|1. A driver accepts a request|
 ||2. A rider confirms that driver|
 ||3. The driver is sent an e-mail to notify him of the confirmed request|
+||4. The system displays a notification inside of the app|
 |Exceptions||
 |Qualities||
 |Constraints||
