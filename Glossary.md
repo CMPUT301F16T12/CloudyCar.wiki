@@ -26,6 +26,12 @@
 - Local Data: All data accessible by a user within the app without internet connectivity.
 - Username: The unique identifying name associated with a profile.
 
+#Reference Links
+- Our app facilitates peer to peer transactions. See https://en.wikipedia.org/wiki/Sharing_economy and https://en.wikipedia.org/wiki/Uberisation
+- Our app will make use of Google Maps API's to display Route information. See https://developers.google.com/maps/
+- Our app allows Riders to post offers to be accepted by Drivers, enabling them to set their own price. This is similar to how Kijiji works, except with rides instead of services. See http://www.kijiji.ca/.
+
+
 
 
 
