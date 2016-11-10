@@ -15,13 +15,7 @@
 ||7. System sends request for rider|
 |Exceptions|7. System fails when attempting to send the request|
 ||7.1 Show error message and return to 4|  
-|Qualities||
-|Constraints||
-|Includes||
-|Extends||
 |Related Artifacts|US 01.01.01, US 01.06.01, UC 10.01.01|
-|Notes||
-|Open Issues||
 |Test Cases|[Request Tests](https://github.com/CMPUT301F16T12/CloudyCar/blob/master/CloudyCar/app/src/test/java/com/cloudycrew/cloudycar/RequestTests.java)|
 
 |UC 01.02.01||
@@ -39,13 +33,7 @@
 ||1.1 Display an empty list and continue|
 ||2. System fails when attempting to retrieve the active requests|
 ||2.1 Show error banner indicating that loading failed and continue|
-|Qualities||
-|Constraints||
-|Includes||
-|Extends||
 |Related Artifacts|US 01.02.01|
-|Notes||
-|Open Issues||
 |Test Cases|[Request Tests](https://github.com/CMPUT301F16T12/CloudyCar/blob/master/CloudyCar/app/src/test/java/com/cloudycrew/cloudycar/RequestTests.java)|
 
 |UC 01.03.01||
@@ -61,13 +49,7 @@
 ||3. The system displays a notification to the rider in app|
 |Exceptions|2. System fails when sending the notification email|
 ||2.1 Add e-mail to a send queue and periodically retry|
-|Qualities||
-|Constraints||
-|Includes||
-|Extends||
 |Related Artifacts|US 01.03.01, UC 05.01.01|
-|Notes||
-|Open Issues||
 |Test Cases|[Request Tests](https://github.com/CMPUT301F16T12/CloudyCar/blob/master/CloudyCar/app/src/test/java/com/cloudycrew/cloudycar/RequestTests.java)|
 
 |UC 01.04.01||
@@ -80,14 +62,7 @@
 |Postcondition|The system cancels the request|
 |Basic Flow|1. Rider chooses a request they want to cancel|
 ||2. System cancels the specified request|
-|Exceptions||
-|Qualities||
-|Constraints||
-|Includes||
-|Extends||
 |Related Artifacts|US 01.04.01|
-|Notes||
-|Open Issues||
 |Test Cases|[Request Tests](https://github.com/CMPUT301F16T12/CloudyCar/blob/master/CloudyCar/app/src/test/java/com/cloudycrew/cloudycar/RequestTests.java)|
 
 |UC 01.05.01||
@@ -106,14 +81,7 @@
 ||4b. System opens a blank email addressed to the driver|
 |Exceptions|4b. The rider has no email apps installed|
 |4b.1 The system notifies the rider that they have no email apps and continues|
-|Qualities||
-|Constraints||
-|Includes||
-|Extends||
 |Related Artifacts|US 01.05.01|
-|Notes||
-|Open Issues||
-|Test Cases||
 
 |UC 01.06.01||
 |---|---|
@@ -126,14 +94,7 @@
 |Basic Flow|1. Rider selects the ride they want to complete|
 ||2. The rider indicates that the request is completed|
 ||3. The system marks the request as completed|
-|Exceptions||
-|Qualities||
-|Constraints||
-|Includes||
-|Extends||
 |Related Artifacts|US 01.07.01|
-|Notes||
-|Open Issues||
 |Test Cases|[Request Tests](https://github.com/CMPUT301F16T12/CloudyCar/blob/master/CloudyCar/app/src/test/java/com/cloudycrew/cloudycar/RequestTests.java)|
 
 |UC 01.07.01||
@@ -146,12 +107,21 @@
 |Postcondition|The rider has selected a driver who accepted the request|
 |Basic Flow|1. Rider selects a driver out of those who accepted the request|
 ||2. The system marks the request as accepted by both the rider and selected driver|
-|Exceptions||
-|Qualities||
-|Constraints||
-|Includes||
-|Extends||
 |Related Artifacts|US 01.08.01|
-|Notes||
-|Open Issues||
 |Test Cases|[Request Tests](https://github.com/CMPUT301F16T12/CloudyCar/blob/master/CloudyCar/app/src/test/java/com/cloudycrew/cloudycar/RequestTests.java)|
+
+|UC 02.01.01||
+|---|---|
+|Use Case Name|See the status of requests|
+|Participating Actors|Users|
+|Goal|To see the status of requests which the user is involved in|
+|Trigger|The user navigates to their request list|
+|Precondition|The user is involved in one or more requests|
+|Postcondition|System displays the status of the user's requests|
+|Basic Flow|1. User requests the list of requests from the system|
+||2. User browses the list of requests they are involved in|
+|Exceptions|1. An error occurs while fetching the requests from the system|
+||1.1 Display an empty list and a message indicating that the requests could not be loaded|
+|Related Artifacts|US 01.01.01, US 01.07.01,  US 01.08.01, US 02.01.01, US 05.01.01, US 08.01.01|
+|Test Cases|1. The list of requests a user is involved in is populated|
+||2. The request list is updated when the user becomes involved in another request|

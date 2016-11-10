@@ -14,14 +14,7 @@
 ||6. The rider confirms the locations|
 |Exceptions|2. The mapping service fails|
 ||2.1 Display an error message stating that the map could not load|
-|Qualities||
-|Constraints||
-|Includes||
-|Extends||
 |Related Artifacts|US 01.01.01, US 10.02.01|
-|Notes||
-|Open Issues||
-|Test Cases|1.|
 
 |UC 10.02.01||
 |---|---|
@@ -36,11 +29,4 @@
 ||3. The driver is shown a map view with the start and end geo-locations clearly marked|
 |Exceptions|3. The mapping service fails|
 ||3.1 Display an error message stating that the map could not load|
-|Qualities||
-|Constraints||
-|Includes||
-|Extends||
 |Related Artifacts|US 01.01.01, US 10.01.01|
-|Notes||
-|Open Issues||
-|Test Cases|1.|

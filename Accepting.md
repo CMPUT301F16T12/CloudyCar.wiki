@@ -13,13 +13,7 @@
 ||2.1 The acceptance is sent once connectivity is regained|
 ||3. The request has already been confirmed for another driver by the rider|
 ||3.1 The system removes the request from this driver's list|
-|Qualities||
-|Constraints||
-|Includes||
-|Extends||
 |Related Artifacts|US 05.01.01, US 08.04.01|
-|Notes||
-|Open Issues||
 |Test Cases|[Accepting Tests](https://github.com/CMPUT301F16T12/CloudyCar/blob/master/CloudyCar/app/src/test/java/com/cloudycrew/cloudycar/AcceptingTests.java)|
 
 |UC 05.02.01||
@@ -34,13 +28,7 @@
 ||2. The system shows the driver the list of their accepted requests|
 |Exceptions|2. Driver has no accepted requests which are awaiting confirmation|
 ||2.1 The system shows an empty list|
-|Qualities||
-|Constraints||
-|Includes||
-|Extends||
 |Related Artifacts|US 05.01.01, US 05.02.01|
-|Notes||
-|Open Issues||
 |Test Cases|[Accepting Tests](https://github.com/CMPUT301F16T12/CloudyCar/blob/master/CloudyCar/app/src/test/java/com/cloudycrew/cloudycar/AcceptingTests.java)|
 
 |UC 05.03.01||
@@ -54,15 +42,7 @@
 |Basic Flow|1. A driver accepts a request|
 ||2. A rider confirms that driver for the request|
 ||3. The system gives the driver visual feedback that the request was confirmed|
-|Exceptions||
-|Qualities||
-|Constraints||
-|Includes||
-|Extends||
 |Related Artifacts|US 01.05.01, US 01.07.01, US 05.03.01, US 05.04.01|
-|Notes||
-|Open Issues||
-|Test Cases|1.|
 
 |UC 05.04.01||
 |---|---|
@@ -76,12 +56,4 @@
 ||2. A rider confirms that driver|
 ||3. The driver is sent an e-mail to notify him of the confirmed request|
 ||4. The system displays a notification inside of the app|
-|Exceptions||
-|Qualities||
-|Constraints||
-|Includes||
-|Extends||
 |Related Artifacts|US 01.05.01, US 01.07.01, US 05.03.01, US 05.04.01|
-|Notes||
-|Open Issues||
-|Test Cases|1.|

@@ -13,13 +13,7 @@
 ||5. System creates accounts for user|
 |Exceptions|4. User failed to choose unique username|
 ||4.1 Show error banner indicating username has been used and return to step 1|
-|Qualities||
-|Constraints||
-|Includes||
-|Extends||
 |Related Artifacts|US 01.05.01, US 03.01.01|
-|Notes||
-|Open Issues||
 |Test Cases|[User Profile Tests](https://github.com/CMPUT301F16T12/CloudyCar/blob/master/CloudyCar/app/src/test/java/com/cloudycrew/cloudycar/UserProfileTests.java)|
 
 |UC 03.02.01||
@@ -36,13 +30,7 @@
 ||4. System updates the user's profile|
 |Exceptions||2. The user breaks the requirements for contact information fields|
 ||2.1 Show error banner indicating what needs to be fixed and return to step 2|
-|Qualities||
-|Constraints||
-|Includes||
-|Extends||
 |Related Artifacts|US 03.01.01, US 03.02.01|
-|Notes||
-|Open Issues||
 |Test Cases|[User Profile Tests](https://github.com/CMPUT301F16T12/CloudyCar/blob/master/CloudyCar/app/src/test/java/com/cloudycrew/cloudycar/UserProfileTests.java)|
 
 |UC 03.03.01||
@@ -56,12 +44,5 @@
 |Basic Flow|1. The user is presented another user's username|
 ||2. The user taps the other user's username|
 ||3. The contact information for the chosen username is displayed|
-|Exceptions||
-|Qualities||
-|Constraints||
-|Includes||
-|Extends||
 |Related Artifacts|US 01.05.01, US 03.01.01, US 03.03.01|
-|Notes||
-|Open Issues||
 |Test Cases|[User Profile Tests](https://github.com/CMPUT301F16T12/CloudyCar/blob/master/CloudyCar/app/src/test/java/com/cloudycrew/cloudycar/UserProfileTests.java)|

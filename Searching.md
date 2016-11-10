@@ -12,13 +12,7 @@
 ||3. Driver is shown a list of open requests matching the geo-location filter|
 |Exceptions|3. There are no open requests which match the geo-location filter|
 ||3.1 System displays an empty list and continues|
-|Qualities||
-|Constraints||
-|Includes||
-|Extends||
 |Related Artifacts|US 01.01.01, US 04.01.01, US 10.02.01|
-|Notes||
-|Open Issues||
 |Test Cases|[Searching Tests](https://github.com/CMPUT301F16T12/CloudyCar/blob/master/CloudyCar/app/src/test/java/com/cloudycrew/cloudycar/SearchingTests.java)|
 
 |UC 04.02.01||
@@ -35,11 +29,5 @@
 ||3. Driver is shown a list of open requests matching the keyword filter|
 |Exceptions|3. There are no open requests which match the keyword filter|
 ||3.1 System displays an empty list and continues|
-|Qualities||
-|Constraints||
-|Includes||
-|Extends||
 |Related Artifacts|US 01.01.01, US 04.02.01|
-|Notes||
-|Open Issues||
 |Test Cases|[Searching Tests](https://github.com/CMPUT301F16T12/CloudyCar/blob/master/CloudyCar/app/src/test/java/com/cloudycrew/cloudycar/SearchingTests.java)|
