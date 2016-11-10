@@ -80,8 +80,9 @@
 ||4a. System begins a phone call with the driver|
 ||4b. System opens a blank email addressed to the driver|
 |Exceptions|4b. The rider has no email apps installed|
-|4b.1 The system notifies the rider that they have no email apps and continues|
+||4b.1 The system notifies the rider that they have no email apps and continues|
 |Related Artifacts|US 01.05.01|
+|Test Cases|[Request Tests](https://github.com/CMPUT301F16T12/CloudyCar/blob/master/CloudyCar/app/src/test/java/com/cloudycrew/cloudycar/RequestTests.java)|
 
 |UC 01.06.01||
 |---|---|
@@ -123,5 +124,4 @@
 |Exceptions|1. An error occurs while fetching the requests from the system|
 ||1.1 Display an empty list and a message indicating that the requests could not be loaded|
 |Related Artifacts|US 01.01.01, US 01.07.01,  US 01.08.01, US 02.01.01, US 05.01.01, US 08.01.01|
-|Test Cases|1. The list of requests a user is involved in is populated|
-||2. The request list is updated when the user becomes involved in another request|
+|Test Cases|[Request Tests](https://github.com/CMPUT301F16T12/CloudyCar/blob/master/CloudyCar/app/src/test/java/com/cloudycrew/cloudycar/RequestTests.java)|
