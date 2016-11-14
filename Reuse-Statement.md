@@ -8,10 +8,10 @@
 
 ## Borrowed Code:
 
-configureCamera() in [DriverRequestDetailsActiviy](https://github.com/CMPUT301F16T12/CloudyCar/blob/master/CloudyCar/app/src/main/java/com/cloudycrew/cloudycar/requestdetails/DriverRequestDetailsActivity.java):
+configureCamera() in [DriverRequestDetailsActiviy](https://github.com/CMPUT301F16T12/CloudyCar/blob/master/CloudyCar/app/src/main/java/com/cloudycrew/cloudycar/requestdetails/DriverRequestDetailsActivity.java#L123):
 
 http://stackoverflow.com/questions/14828217/android-map-v2-zoom-to-show-all-the-markers
 
-convertStreamToString() in [AndroidFileService](https://github.com/CMPUT301F16T12/CloudyCar/blob/master/CloudyCar/app/src/main/java/com/cloudycrew/cloudycar/fileservices/AndroidFileService.java):
+convertStreamToString() in [AndroidFileService](https://github.com/CMPUT301F16T12/CloudyCar/blob/master/CloudyCar/app/src/main/java/com/cloudycrew/cloudycar/fileservices/AndroidFileService.java#L49):
 
 http://stackoverflow.com/a/5445161
