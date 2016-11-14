@@ -1,4 +1,4 @@
-Libraries Used:
+## Libraries Used:
 * [Butterknife](https://github.com/JakeWharton/butterknife)
 * [RxAndroid](https://github.com/ReactiveX/RxAndroid)
 * [RxJava](https://github.com/ReactiveX/RxJava)
@@ -6,7 +6,7 @@ Libraries Used:
 * [Mockito](https://github.com/mockito/mockito)
 * [PatternedTextWatcher](https://github.com/zsavely/PatternedTextWatcher)
 
-Borrowed Code:
+## Borrowed Code:
 
 configureCamera() in [DriverRequestDetailsActiviy](https://github.com/CMPUT301F16T12/CloudyCar/blob/master/CloudyCar/app/src/main/java/com/cloudycrew/cloudycar/requestdetails/DriverRequestDetailsActivity.java):
 
