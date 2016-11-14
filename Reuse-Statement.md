@@ -5,6 +5,8 @@
 * [Retrolambda](https://github.com/orfjackal/retrolambda)
 * [Mockito](https://github.com/mockito/mockito)
 * [PatternedTextWatcher](https://github.com/zsavely/PatternedTextWatcher)
+* [Java Client for Google Maps Services](https://github.com/googlemaps/google-maps-services-java)
+* [RoundedImageView](https://github.com/vinc3m1/RoundedImageView)
 
 ## Borrowed Code:
 
