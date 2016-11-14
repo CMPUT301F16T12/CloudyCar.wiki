@@ -10,3 +10,4 @@
 * [UML](https://github.com/CMPUT301F16T12/CloudyCar/wiki/Uml)
 * [Release Plans](https://github.com/CMPUT301F16T12/CloudyCar/wiki/Release-Planning)
 * [Glossary](https://github.com/CMPUT301F16T12/CloudyCar/wiki/Glossary)
+* [Reuse Statement](https://github.com/CMPUT301F16T12/CloudyCar/wiki/Reuse-Statement)
