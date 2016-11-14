@@ -1,5 +1,6 @@
 ## Libraries Used:
 * [Butterknife](https://github.com/JakeWharton/butterknife)
+* [JestDroid](https://github.com/searchbox-io/Jest/tree/master/jest-droid)
 * [RxAndroid](https://github.com/ReactiveX/RxAndroid)
 * [RxJava](https://github.com/ReactiveX/RxJava)
 * [Retrolambda](https://github.com/orfjackal/retrolambda)
