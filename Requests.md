@@ -111,6 +111,21 @@
 |Related Artifacts|US 01.08.01|
 |Test Cases|[Request Tests](https://github.com/CMPUT301F16T12/CloudyCar/blob/master/CloudyCar/app/src/test/java/com/cloudycrew/cloudycar/RequestTests.java)|
 
+|UC 01.08.01||
+|---|---|
+|Use Case Name|Descriptions of driver vehicles|
+|Participating Actors|Rider|
+|Goal|See a description of a driver's vehicle|
+|Trigger|The rider views a driver's profile|
+|Precondition|The rider has an accepted request|
+|Postcondition|The rider has been shown details of the driver's vehicle|
+|Basic Flow|1. Rider views the list of accepted drivers|
+||2. Rider chooses a driver to see more information about|
+||3. System displays driver's details along with car information to the rider|
+|Related Artifacts|US 01.09.01|
+|Test Cases|[User Profile Tests](https://github.com/CMPUT301F16T12/CloudyCar/blob/master/CloudyCar/app/src/test/java/com/cloudycrew/cloudycar/UserProfileTests.java)|
+
+
 |UC 02.01.01||
 |---|---|
 |Use Case Name|See the status of requests|

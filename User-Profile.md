@@ -46,3 +46,17 @@
 ||3. The contact information for the chosen username is displayed|
 |Related Artifacts|US 01.05.01, US 03.01.01, US 03.03.01|
 |Test Cases|[User Profile Tests](https://github.com/CMPUT301F16T12/CloudyCar/blob/master/CloudyCar/app/src/test/java/com/cloudycrew/cloudycar/UserProfileTests.java)|
+
+|UC 03.04.01||
+|---|---|
+|Use Case Name|Store details about a driver's vehicle in their user profile|
+|Participating Actors|Driver|
+|Goal|To allow a driver to provide details about their vehicle|
+|Trigger|Driver visits their user profile|
+|Precondition|The driver has an account|
+|Postcondition|The driver's account now has vehicle details associated with it|
+|Basic Flow|1. The driver visits their profile|
+||2. The driver chooses to edit their profile|
+||3. The driver enters details about their vehicle|
+|Related Artifacts|US 01.09.01, US 03.01.01, US 03.04.01|
+|Test Cases|[User Profile Tests](https://github.com/CMPUT301F16T12/CloudyCar/blob/master/CloudyCar/app/src/test/java/com/cloudycrew/cloudycar/UserProfileTests.java)|
