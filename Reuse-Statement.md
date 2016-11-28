@@ -21,3 +21,6 @@ convertStreamToString() in [AndroidFileService](https://github.com/CMPUT301F16T1
 http://stackoverflow.com/a/5445161
 
 http://stackoverflow.com/a/31029389/4880644
+
+https://developer.android.com/reference/android/view/View.html
+https://github.com/nemanja-kovacevic/recycler-view-swipe-to-delete
