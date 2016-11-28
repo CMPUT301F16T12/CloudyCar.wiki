@@ -3,12 +3,13 @@
 * [JestDroid](https://github.com/searchbox-io/Jest/tree/master/jest-droid)
 * [RxAndroid](https://github.com/ReactiveX/RxAndroid)
 * [RxJava](https://github.com/ReactiveX/RxJava)
-* [Retrolambda](https://github.com/orfjackal/retrolambda)
 * [Mockito](https://github.com/mockito/mockito)
 * [PatternedTextWatcher](https://github.com/zsavely/PatternedTextWatcher)
 * [Java Client for Google Maps Services](https://github.com/googlemaps/google-maps-services-java)
 * [RoundedImageView](https://github.com/vinc3m1/RoundedImageView)
 * [Google Map Utils](http://googlemaps.github.io/android-maps-utils)
+* [ViewCellAdapter](https://github.com/gantonious/ViewCellAdapter)
+* [Gson](https://github.com/google/gson)
 
 ## Borrowed Code:
 
