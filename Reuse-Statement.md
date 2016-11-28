@@ -8,6 +8,7 @@
 * [PatternedTextWatcher](https://github.com/zsavely/PatternedTextWatcher)
 * [Java Client for Google Maps Services](https://github.com/googlemaps/google-maps-services-java)
 * [RoundedImageView](https://github.com/vinc3m1/RoundedImageView)
+* [Google Map Utils](http://googlemaps.github.io/android-maps-utils)
 
 ## Borrowed Code:
 
@@ -18,3 +19,4 @@ http://stackoverflow.com/questions/14828217/android-map-v2-zoom-to-show-all-the-
 convertStreamToString() in [AndroidFileService](https://github.com/CMPUT301F16T12/CloudyCar/blob/master/CloudyCar/app/src/main/java/com/cloudycrew/cloudycar/fileservices/AndroidFileService.java#L49):
 
 http://stackoverflow.com/a/5445161
+http://stackoverflow.com/a/31029389/4880644
